@@ -1,0 +1,2170 @@
+/* 背景漸層遮罩 */
+.carousel-mask {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+            rgba(43, 27, 18, 0.95) 0%,
+            rgba(43, 27, 18, 0.80) 30%,
+            rgba(43, 27, 18, 0.35) 65%,
+            rgba(43, 27, 18, 0.05) 100%);
+}
+
+/* Caption 左側垂直置中 */
+.carousel-caption.banner-caption {
+    position: absolute;
+    top: 50%;
+    left: 12%;
+    right: auto;
+    bottom: auto;
+    transform: translateY(-50%);
+    width: 50%;
+    text-align: left;
+    padding: 30px 0;
+}
+
+/* 招生標籤 */
+.banner-subtitle {
+    display: inline-block;
+    background-color: rgba(242, 169, 59, 0.16);
+    border: 1px solid #F2A93B;
+    color: #F2A93B;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* 招生主標題 */
+.banner-title {
+    font-size: clamp(40px, 5vw, 76px);
+    font-weight: 900;
+    line-height: 1.3;
+    letter-spacing: 3px;
+    color: #ffffff;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+
+/* 主標題強調文字 */
+.banner-title span {
+    color: #F2A93B;
+}
+
+/* 招生文案 */
+.banner-description {
+    max-width: 600px;
+    font-size: 20px;
+    line-height: 1.9;
+    letter-spacing: 1px;
+    color: #F3EAE0;
+}
+
+/* 主要按鈕 */
+.banner-btn-primary {
+    background-color: #D95338;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.banner-btn-primary:hover {
+    background-color: #C04127;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(217, 83, 56, 0.45);
+}
+
+/* 外框按鈕 */
+.banner-btn-outline {
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.banner-btn-outline:hover {
+    background-color: #FAF6F0;
+    color: #2B1B12;
+    transform: translateY(-3px);
+}
+
+/* RWD 響應式排版 */
+@media screen and (max-width: 768px) {
+
+    .carousel-caption.banner-caption {
+        left: 12%;
+        width: 76%;
+    }
+
+    .banner-title {
+        font-size: 36px;
+        letter-spacing: 1px;
+    }
+
+    .banner-description {
+        font-size: 16px;
+    }
+
+    .banner-subtitle {
+        font-size: 14px;
+    }
+
+    .carousel-mask {
+        background: rgba(43, 27, 18, 0.82);
+    }
+
+    .banner-btn-primary,
+    .banner-btn-outline {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+}
+
+/* s04 */
+/* ========================================
+            s04 品牌歷程與教學成果
+            ======================================== */
+
+#s04 {
+    --about-primary: #2B1B12;
+    --about-secondary: #5C3A21;
+    --about-accent: #D95338;
+    --about-gold: #F2A93B;
+    --about-white: #ffffff;
+    --about-text: #635347;
+    --about-bg: #FAF6F0;
+
+    background-color: var(--about-bg);
+    overflow: hidden;
+}
+
+/* 左側背景圖片 */
+#s04 .about-image {
+    position: relative;
+    min-height: 650px;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* 圖片漸層遮罩 */
+#s04 .about-image-mask {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(180deg,
+            rgba(43, 27, 18, 0.10),
+            rgba(43, 27, 18, 0.48),
+            rgba(43, 27, 18, 0.95));
+}
+
+/* 圖片上的品牌文字 */
+#s04 .about-image-content {
+    position: absolute;
+    left: 30px;
+    right: 30px;
+    bottom: 50px;
+
+    color: var(--about-white);
+    text-align: center;
+}
+
+#s04 .about-image-content i {
+    color: var(--about-gold);
+}
+
+#s04 .about-image-content .display-4 {
+    color: var(--about-gold);
+    letter-spacing: 3px;
+}
+
+#s04 .about-image-content .h4 {
+    letter-spacing: 5px;
+    margin-top: 15px;
+}
+
+/* 右側品牌介紹區域 */
+#s04 .about-content {
+    padding: 60px 50px;
+}
+
+/* 英文小標題 */
+#s04 .about-subtitle {
+    display: inline-block;
+
+    background-color: rgba(217, 83, 56, 0.10);
+    border: 1px solid var(--about-accent);
+    color: #B83E25;
+
+    padding: 8px 20px;
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* 品牌主標題 */
+#s04 .about-title {
+    font-size: clamp(28px, 3vw, 46px);
+    font-weight: 900;
+    line-height: 1.5;
+    letter-spacing: 2px;
+
+    color: var(--about-primary);
+}
+
+/* 主標題強調文字 */
+#s04 .about-title span {
+    color: var(--about-accent);
+}
+
+/* 品牌介紹文案 */
+#s04 .about-description {
+    font-size: 17px;
+    line-height: 1.9;
+    letter-spacing: 1px;
+
+    color: var(--about-text);
+}
+
+#s04 .about-description p {
+    margin-bottom: 12px;
+}
+
+/* ========================================
+   教學成果數據卡片
+======================================== */
+
+#s04 .achievement-item {
+    position: relative;
+
+    height: 100%;
+    padding: 25px 10px;
+
+    background-color: var(--about-white);
+    border: 1px solid rgba(43, 27, 18, 0.08);
+    border-bottom: 4px solid var(--about-accent);
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(43, 27, 18, 0.06);
+
+    transition: 0.3s;
+}
+
+/* 成果卡片 Hover 效果 */
+#s04 .achievement-item:hover {
+    transform: translateY(-8px);
+
+    background-color: var(--about-primary);
+
+    box-shadow: 0 10px 25px rgba(43, 27, 18, 0.22);
+}
+
+/* 成果圖示 */
+#s04 .achievement-icon {
+    font-size: 32px;
+    color: var(--about-accent);
+    margin-bottom: 15px;
+
+    transition: 0.3s;
+}
+
+/* 成果標題 */
+#s04 .achievement-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--about-text);
+
+    margin-bottom: 8px;
+
+    transition: 0.3s;
+}
+
+/* 成果數字 */
+#s04 .achievement-number {
+    font-size: clamp(30px, 3vw, 48px);
+    font-weight: 900;
+    line-height: 1.2;
+
+    color: var(--about-primary);
+
+    transition: 0.3s;
+}
+
+/* 數字單位 */
+#s04 .achievement-unit {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Hover 文字配色 */
+#s04 .achievement-item:hover .achievement-icon,
+#s04 .achievement-item:hover .achievement-number {
+    color: var(--about-gold);
+}
+
+#s04 .achievement-item:hover .achievement-title {
+    color: var(--about-white);
+}
+
+/* ========================================
+            RWD 響應式排版
+            ======================================== */
+
+/* 平板 */
+@media screen and (max-width: 991px) {
+
+    #s04 .about-content {
+        padding: 40px 25px;
+    }
+
+    #s04 .about-description {
+        font-size: 16px;
+    }
+
+}
+
+/* 手機 */
+@media screen and (max-width: 767px) {
+
+    #s04 .about-image {
+        min-height: 350px;
+    }
+
+    #s04 .about-image-content {
+        bottom: 30px;
+    }
+
+    #s04 .about-content {
+        padding: 40px 20px;
+    }
+
+    #s04 .about-title {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    #s04 .about-description {
+        font-size: 15px;
+    }
+
+    #s04 .about-subtitle {
+        font-size: 13px;
+    }
+
+    #s04 .achievement-title {
+        font-size: 14px;
+    }
+
+    #s04 .achievement-number {
+        font-size: 36px;
+    }
+
+}
+
+
+/* ==============================
+   s06 經營理念
+   Warm Terracotta & Cream Style
+================================= */
+
+#s06 {
+    position: relative;
+    background-color: #fff;
+    overflow: hidden;
+    color: #2B1B12;
+}
+
+/* 左側背景圖片 */
+#s06 .s06-image {
+    left: 0;
+    width: 41.666667%;
+    background-image: url("../img/bread01.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* 圖片暖棕漸層遮罩 */
+#s06 .s06-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg,
+            rgba(217, 83, 56, 0.14),
+            rgba(43, 27, 18, 0.08));
+}
+
+/* 右側內容 */
+#s06 .s06-content {
+    position: relative;
+    z-index: 2;
+    padding-left: 45px;
+    padding-right: 30px;
+}
+
+/* 英文小標 */
+#s06 .s06-subtitle {
+    display: inline-block;
+    color: #D95338;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+/* 中文主標題 */
+#s06 .s06-title {
+    color: #2B1B12;
+    font-size: 36px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+/* 標題裝飾線 */
+#s06 .s06-line {
+    width: 65px;
+    height: 4px;
+    background: linear-gradient(to right,
+            #D95338,
+            #F2A93B);
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+/* 經營理念內文 */
+#s06 .s06-description {
+    font-size: 16px;
+    line-height: 2.1;
+    color: #635347;
+    text-align: justify;
+    margin-top: 30px;
+}
+
+/* 查看更多按鈕 */
+#s06 .s06-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 12px 28px;
+    color: #fff;
+    background-color: #D95338;
+    border: 2px solid #D95338;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#s06 .s06-btn span {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+#s06 .s06-btn:hover {
+    background-color: #B83E25;
+    border-color: #B83E25;
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(217, 83, 56, 0.28);
+    transform: translateY(-3px);
+}
+
+#s06 .s06-btn:hover span {
+    transform: translateX(5px);
+}
+
+/* 企業精神卡片 */
+#s06 .s06-card {
+    position: relative;
+    padding: 30px 25px;
+    background-color: #FDF8F2;
+    border-radius: 15px;
+    border-bottom: 4px solid #D95338;
+    transition: all 0.3s ease;
+}
+
+/* 卡片 Hover */
+#s06 .s06-card:hover {
+    transform: translateY(-8px);
+    background-color: #F9EFE3;
+    box-shadow: 0 10px 25px rgba(92, 58, 33, 0.12);
+}
+
+/* 卡片編號 */
+#s06 .s06-card-number {
+    color: rgba(217, 83, 56, 0.22);
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 18px;
+}
+
+/* 卡片標題 */
+#s06 .s06-card-title {
+    color: #B83E25;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+/* 卡片內文 */
+#s06 .s06-card p {
+    color: #635347;
+    font-size: 14px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 0;
+}
+
+/* 平板尺寸 */
+@media (max-width: 991px) {
+
+    #s06 .s06-content {
+        padding-left: 30px;
+        padding-right: 20px;
+    }
+
+    #s06 .s06-title {
+        font-size: 30px;
+    }
+
+    #s06 .s06-description {
+        font-size: 15px;
+    }
+
+}
+
+/* 手機尺寸 */
+@media (max-width: 767px) {
+
+    #s06 {
+        padding: 0 0 30px;
+    }
+
+    #s06 .s06-content {
+        padding: 45px 20px !important;
+    }
+
+    #s06 .s06-title {
+        font-size: 28px;
+    }
+
+    #s06 .s06-description {
+        font-size: 15px;
+        line-height: 2;
+    }
+
+    #s06 .s06-card {
+        padding: 25px 22px;
+    }
+
+    #s06 .s06-card-title {
+        font-size: 19px;
+    }
+
+}
+
+
+/* ========================================
+   s07 專業師資與團隊介紹
+======================================== */
+
+#s07 {
+    --team-primary: #2B1B12;
+    --team-secondary: #5C3A21;
+    --team-accent: #D95338;
+    --team-white: #ffffff;
+    --team-text: #635347;
+    --team-bg: #FAF6F0;
+
+    background-color: var(--team-bg);
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+/* ========================================
+   區塊標題
+======================================== */
+
+/* 英文小標題 */
+#s07 .s07-subtitle {
+    color: var(--team-accent);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+/* 中文主標題 */
+#s07 .s07-title {
+    color: var(--team-primary);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 900;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+/* 標題裝飾線 */
+#s07 .s07-line {
+    width: 65px;
+    height: 4px;
+    background: linear-gradient(to right,
+            #D95338,
+            #F2A93B);
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+/* 區塊介紹文字 */
+#s07 .s07-description {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+    color: var(--team-text);
+    font-size: 17px;
+    line-height: 1.9;
+    letter-spacing: 1px;
+}
+
+/* ========================================
+   團隊成員卡片
+======================================== */
+
+#s07 .s07-card {
+    display: flex;
+    align-items: stretch;
+
+    height: 100%;
+    padding: 18px;
+
+    background-color: var(--team-white);
+    border: 1px solid rgba(43, 27, 18, 0.08);
+    border-radius: 16px;
+    border-bottom: 4px solid var(--team-accent);
+
+    box-shadow: 0 5px 20px rgba(43, 27, 18, 0.06);
+
+    transition: all 0.35s ease;
+}
+
+/* 卡片 Hover 效果 */
+#s07 .s07-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--team-accent);
+
+    box-shadow: 0 15px 35px rgba(43, 27, 18, 0.14);
+}
+
+/* ========================================
+   左側人物圖片
+======================================== */
+
+#s07 .s07-image {
+    position: relative;
+
+    flex: 0 0 38%;
+    min-width: 0;
+    min-height: 260px;
+
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* 人物照片 */
+#s07 .s07-photo {
+    position: absolute;
+    inset: 0;
+
+    background-size: cover;
+    background-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+/* 人物圖片漸層遮罩 */
+#s07 .s07-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(180deg,
+            rgba(43, 27, 18, 0) 45%,
+            rgba(43, 27, 18, 0.85) 100%);
+
+    pointer-events: none;
+}
+
+/* 人物照片 Hover 放大 */
+#s07 .s07-card:hover .s07-photo {
+    transform: scale(1.08);
+}
+
+/* 圖片下方英文標籤 */
+#s07 .s07-image-label {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 18px;
+    z-index: 2;
+
+    color: #F9EFE3;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-align: center;
+
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   右側人物介紹
+======================================== */
+
+#s07 .s07-content {
+    flex: 1;
+    min-width: 0;
+    padding: 15px 8px 15px 22px;
+}
+
+/* 英文職稱 */
+#s07 .s07-role {
+    color: #B83E25;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    margin-bottom: 10px;
+}
+
+/* 中文職稱 */
+#s07 .s07-name {
+    color: var(--team-primary);
+    font-size: clamp(21px, 2vw, 26px);
+    font-weight: 900;
+    letter-spacing: 1px;
+
+    margin-bottom: 12px;
+}
+
+/* 卡片標題裝飾線 */
+#s07 .s07-card-line {
+    width: 35px;
+    height: 3px;
+    background-color: var(--team-accent);
+    border-radius: 5px;
+
+    margin-bottom: 15px;
+
+    transition: width 0.3s ease;
+}
+
+/* Hover 裝飾線延伸 */
+#s07 .s07-card:hover .s07-card-line {
+    width: 70px;
+}
+
+/* 人物介紹文字 */
+#s07 .s07-intro {
+    color: var(--team-text);
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+/* ========================================
+   專業能力條列
+======================================== */
+
+#s07 .s07-skills {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#s07 .s07-skills li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+
+    color: var(--team-secondary);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.7;
+
+    margin-bottom: 8px;
+}
+
+/* 條列式圖示 */
+#s07 .s07-skills li i {
+    flex-shrink: 0;
+    color: var(--team-accent);
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+#s07 .s07-skills li:last-child {
+    margin-bottom: 0;
+}
+
+/* ========================================
+   RWD 響應式排版
+======================================== */
+
+/* 平板尺寸 */
+@media screen and (max-width: 991px) {
+
+    #s07 {
+        padding: 60px 0;
+    }
+
+    #s07 .s07-image {
+        flex: 0 0 35%;
+    }
+
+    #s07 .s07-content {
+        padding: 20px 25px;
+    }
+
+    #s07 .s07-name {
+        font-size: 26px;
+    }
+}
+
+/* 手機尺寸 */
+@media screen and (max-width: 575px) {
+
+    #s07 {
+        padding: 45px 0;
+    }
+
+    #s07 .s07-subtitle {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    #s07 .s07-title {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    #s07 .s07-description {
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+    #s07 .s07-card {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    #s07 .s07-image {
+        flex: none;
+        width: 100%;
+        height: 280px;
+        min-height: 0;
+    }
+
+    #s07 .s07-content {
+        padding: 25px 12px 15px;
+    }
+
+    #s07 .s07-name {
+        font-size: 24px;
+    }
+
+    #s07 .s07-image-label {
+        font-size: 14px;
+    }
+
+    #s07 .s07-skills li {
+        font-size: 15px;
+    }
+}
+
+/* 尊重使用者減少動畫的系統設定 */
+@media (prefers-reduced-motion: reduce) {
+
+    #s07 .s07-card,
+    #s07 .s07-photo,
+    #s07 .s07-card-line {
+        transition: none;
+    }
+
+    #s07 .s07-card:hover,
+    #s07 .s07-card:hover .s07-photo {
+        transform: none;
+    }
+}
+
+
+/* ========================================
+   s08 課程方案介紹
+======================================== */
+
+#s08 {
+    --course-primary: #2B1B12;
+    --course-secondary: #5C3A21;
+    --course-accent: #D95338;
+    --course-text: #635347;
+    --course-white: #ffffff;
+    --course-light: #FDF8F2;
+
+    position: relative;
+    background-color: var(--course-white);
+    overflow: hidden;
+}
+
+/* ========================================
+   左側課程介紹
+======================================== */
+
+#s08 .s08-content {
+    position: relative;
+    z-index: 2;
+
+    padding-top: 70px;
+    padding-bottom: 70px;
+    padding-right: 50px;
+}
+
+/* 英文小標題 */
+#s08 .s08-subtitle {
+    color: #B83E25;
+
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 4px;
+
+    margin-bottom: 12px;
+}
+
+/* 中文主標題 */
+#s08 .s08-title {
+    color: var(--course-primary);
+
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 900;
+    letter-spacing: 3px;
+    line-height: 1.5;
+
+    margin-bottom: 18px;
+}
+
+/* 標題裝飾線 */
+#s08 .s08-line {
+    width: 65px;
+    height: 4px;
+
+    background: linear-gradient(to right,
+            #D95338,
+            #F2A93B);
+
+    border-radius: 10px;
+}
+
+/* 課程介紹文字 */
+#s08 .s08-description {
+    color: var(--course-text);
+
+    font-size: 16px;
+    line-height: 2;
+    letter-spacing: 1px;
+
+    margin-bottom: 25px;
+}
+
+/* ========================================
+   課程特色標籤
+======================================== */
+
+#s08 .s08-tag {
+    display: inline-flex;
+    align-items: center;
+
+    background-color: var(--course-light);
+    color: #B83E25;
+
+    border: 1px solid rgba(217, 83, 56, 0.3);
+    border-radius: 30px;
+
+    padding: 7px 15px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+#s08 .s08-tag:hover {
+    background-color: var(--course-accent);
+    color: var(--course-white);
+
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   課程名稱
+======================================== */
+
+#s08 .s08-program-name {
+    background: linear-gradient(135deg,
+            #2B1B12,
+            #5C3A21);
+
+    color: var(--course-white);
+
+    padding: 18px 20px;
+    border-radius: 8px;
+    border-left: 5px solid #F2A93B;
+
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    margin-bottom: 25px;
+}
+
+#s08 .s08-program-name i {
+    color: #F2A93B;
+}
+
+/* ========================================
+   課程描述清單
+======================================== */
+
+#s08 .s08-details {
+    margin-bottom: 25px;
+}
+
+/* 描述清單標題 */
+#s08 .s08-details>dt {
+    color: var(--course-secondary);
+
+    font-size: 15px;
+    font-weight: 800;
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid #EFE6DC;
+}
+
+/* 標題圖示 */
+#s08 .s08-details>dt i {
+    width: 20px;
+
+    color: var(--course-accent);
+    text-align: center;
+
+    margin-right: 4px;
+}
+
+/* 描述清單內容 */
+#s08 .s08-details>dd {
+    color: var(--course-text);
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+
+    margin-bottom: 0;
+
+    border-bottom: 1px solid #EFE6DC;
+}
+
+/* ========================================
+   課程內容條列
+======================================== */
+
+#s08 .s08-course-list {
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+}
+
+#s08 .s08-course-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+
+    margin-bottom: 8px;
+}
+
+#s08 .s08-course-list li i {
+    flex-shrink: 0;
+
+    color: var(--course-accent);
+    font-size: 14px;
+
+    margin-top: 7px;
+}
+
+#s08 .s08-course-list li:last-child {
+    margin-bottom: 0;
+}
+
+/* 課程時數 */
+#s08 .s08-hours {
+    color: #B83E25;
+
+    font-size: 26px;
+    font-weight: 900;
+
+    margin-right: 5px;
+}
+
+/* ========================================
+   巢狀描述清單
+======================================== */
+
+#s08 .s08-nested-list {
+    background-color: #FAF6F0;
+
+    border-radius: 8px;
+
+    padding: 15px 8px;
+    margin: 0;
+}
+
+#s08 .s08-nested-list dt {
+    color: var(--course-secondary);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    margin-bottom: 8px;
+}
+
+#s08 .s08-nested-list dd {
+    color: var(--course-text);
+
+    font-size: 14px;
+
+    margin-bottom: 8px;
+}
+
+#s08 .s08-nested-list dt:last-of-type,
+#s08 .s08-nested-list dd:last-of-type {
+    margin-bottom: 0;
+}
+
+/* ========================================
+   課程價格卡片
+======================================== */
+
+#s08 .s08-price-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    background-color: var(--course-light);
+
+    padding: 25px;
+
+    border: 1px solid rgba(217, 83, 56, 0.25);
+    border-left: 5px solid var(--course-accent);
+    border-radius: 12px;
+}
+
+/* 方案名稱 */
+#s08 .s08-price-label {
+    color: var(--course-secondary);
+
+    font-size: 16px;
+    font-weight: 800;
+
+    margin-bottom: 5px;
+}
+
+/* 原始價格 */
+#s08 .s08-original-price {
+    color: #8C7A6B;
+
+    font-size: 14px;
+    text-decoration: line-through;
+}
+
+/* 優惠價格 */
+#s08 .s08-price {
+    color: #B83E25;
+
+    font-size: clamp(36px, 4vw, 48px);
+    font-weight: 900;
+    line-height: 1.5;
+}
+
+#s08 .s08-price span {
+    font-size: 18px;
+}
+
+#s08 .s08-price small {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* 價格補充說明 */
+#s08 .s08-price-note {
+    color: var(--course-text);
+    font-size: 12px;
+}
+
+/* ========================================
+   招生按鈕
+======================================== */
+
+#s08 .s08-action {
+    text-align: center;
+}
+
+#s08 .s08-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--course-accent);
+    color: var(--course-white);
+
+    border: 2px solid var(--course-accent);
+    border-radius: 30px;
+
+    padding: 13px 22px;
+
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    transition: all 0.3s ease;
+}
+
+#s08 .s08-btn:hover {
+    background-color: var(--course-primary);
+    border-color: var(--course-primary);
+    color: var(--course-white);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(43, 27, 18, 0.25);
+}
+
+#s08 .s08-btn .fa-arrow-right {
+    transition: transform 0.3s ease;
+}
+
+#s08 .s08-btn:hover .fa-arrow-right {
+    transform: translateX(4px);
+}
+
+#s08 .s08-action-note {
+    color: var(--course-text);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    margin-top: 10px;
+}
+
+/* ========================================
+   右側形象圖片
+======================================== */
+
+#s08 .s08-image {
+    position: absolute;
+
+    top: 0;
+    right: 0;
+    bottom: 0;
+
+    width: 41.666667%;
+
+    background-size: cover;
+    background-position: center center;
+}
+
+/* 圖片漸層遮罩 */
+#s08 .s08-image-mask {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(180deg,
+            rgba(43, 27, 18, 0.15) 0%,
+            rgba(43, 27, 18, 0.45) 40%,
+            rgba(43, 27, 18, 0.95) 100%);
+}
+
+/* 圖片上的招生文案 */
+#s08 .s08-image-content {
+    position: absolute;
+
+    left: 30px;
+    right: 30px;
+    bottom: 80px;
+
+    z-index: 1;
+
+    color: var(--course-white);
+    text-align: center;
+}
+
+#s08 .s08-image-content>i {
+    color: #F2A93B;
+}
+
+/* 圖片英文標題 */
+#s08 .s08-image-subtitle {
+    color: #F6C36B;
+
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+/* 圖片中文標題 */
+#s08 .s08-image-title {
+    font-size: clamp(30px, 3vw, 48px);
+    font-weight: 900;
+    line-height: 1.5;
+    letter-spacing: 4px;
+
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+
+/* 圖片標題裝飾線 */
+#s08 .s08-image-line {
+    width: 60px;
+    height: 4px;
+
+    background-color: #F2A93B;
+
+    border-radius: 10px;
+
+    margin: 25px auto;
+}
+
+/* 圖片補充文案 */
+#s08 .s08-image-content p {
+    color: #EFE6DC;
+
+    font-size: 16px;
+    line-height: 1.9;
+    letter-spacing: 1px;
+
+    margin-bottom: 0;
+}
+
+/* ========================================
+   RWD 響應式排版
+======================================== */
+
+/* 平板尺寸 */
+@media screen and (max-width: 991px) {
+
+    #s08 .s08-content {
+        padding-top: 50px;
+        padding-bottom: 50px;
+        padding-right: 25px;
+    }
+
+    #s08 .s08-details>dt,
+    #s08 .s08-details>dd {
+        font-size: 14px;
+    }
+
+    #s08 .s08-price-box {
+        padding: 20px;
+    }
+
+    #s08 .s08-action {
+        width: 100%;
+    }
+
+    #s08 .s08-btn {
+        width: 100%;
+    }
+
+    #s08 .s08-image-content {
+        left: 15px;
+        right: 15px;
+        bottom: 50px;
+    }
+
+    #s08 .s08-image-title {
+        font-size: 32px;
+    }
+}
+
+/* 手機尺寸 */
+@media screen and (max-width: 767px) {
+
+    #s08 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #s08 .container {
+        order: 1;
+    }
+
+    #s08 .s08-content {
+        padding: 45px 20px;
+    }
+
+    #s08 .s08-heading {
+        text-align: center;
+    }
+
+    #s08 .s08-subtitle {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    #s08 .s08-title {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    #s08 .s08-line {
+        margin: 0 auto;
+    }
+
+    #s08 .s08-description {
+        font-size: 15px;
+    }
+
+    #s08 .s08-program-name {
+        font-size: 18px;
+    }
+
+    #s08 .s08-image {
+        position: relative;
+
+        order: 2;
+
+        width: 100%;
+        height: 400px;
+    }
+
+    #s08 .s08-image-content {
+        bottom: 35px;
+    }
+
+    #s08 .s08-image-title {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    #s08 .s08-image-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    #s08 .s08-image-content p {
+        font-size: 14px;
+    }
+
+    #s08 .s08-price-box {
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+/* 小尺寸手機 */
+@media screen and (max-width: 575px) {
+
+    #s08 .s08-details>dt {
+        border-bottom: none;
+
+        padding-top: 15px;
+        padding-bottom: 0;
+
+        font-size: 16px;
+    }
+
+    #s08 .s08-details>dd {
+        padding-top: 8px;
+        padding-bottom: 15px;
+    }
+
+    #s08 .s08-nested-list dt {
+        margin-bottom: 2px;
+    }
+
+    #s08 .s08-nested-list dd {
+        margin-bottom: 12px;
+    }
+
+    #s08 .s08-price {
+        font-size: 40px;
+    }
+}
+
+/* 減少動畫設定 */
+@media (prefers-reduced-motion: reduce) {
+
+    #s08 .s08-tag,
+    #s08 .s08-btn,
+    #s08 .s08-btn .fa-arrow-right {
+        transition: none;
+    }
+
+    #s08 .s08-tag:hover,
+    #s08 .s08-btn:hover,
+    #s08 .s08-btn:hover .fa-arrow-right {
+        transform: none;
+    }
+}
+
+/* ========================================
+   s10 徵才招募區塊
+======================================== */
+
+#s10 {
+    --career-primary: #2B1B12;
+    --career-secondary: #5C3A21;
+    --career-accent: #D95338;
+    --career-gold: #F2A93B;
+    --career-white: #ffffff;
+    --career-text: #635347;
+    --career-bg: #FAF6F0;
+
+    background-color: var(--career-bg);
+    padding-top: 80px;
+    overflow: hidden;
+}
+
+
+/* ========================================
+   區塊標題
+======================================== */
+
+/* 英文小標題 */
+#s10 .s10-subtitle {
+    color: #B83E25;
+
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 4px;
+
+    margin-bottom: 12px;
+}
+
+/* 中文主標題 */
+#s10 .s10-title {
+    color: var(--career-primary);
+
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 900;
+    letter-spacing: 4px;
+
+    margin-bottom: 20px;
+}
+
+/* 標題裝飾線 */
+#s10 .s10-line {
+    width: 65px;
+    height: 4px;
+
+    background: linear-gradient(to right,
+            #D95338,
+            #F2A93B);
+
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+/* 區塊介紹文字 */
+#s10 .s10-description {
+    max-width: 750px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    color: var(--career-text);
+
+    font-size: 17px;
+    line-height: 1.9;
+    letter-spacing: 1px;
+}
+
+
+/* ========================================
+   職缺背景圖片
+======================================== */
+
+#s10 .s10-job {
+    position: relative;
+
+    min-height: 650px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    padding: 45px 30px;
+    overflow: hidden;
+}
+
+/* 課程規劃經理背景 */
+#s10 .s10-job-01 {
+    background-image: url("../img/planner.jpg");
+    background-position: 30% center;
+}
+
+/* 業務經理背景 */
+#s10 .s10-job-02 {
+    background-image: url("../img/manerger.jpg");
+    background-position: center;
+}
+
+/* 背景漸層遮罩 */
+#s10 .s10-job::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(135deg,
+            rgba(43, 27, 18, 0.38),
+            rgba(43, 27, 18, 0.88));
+
+    transition: all 0.4s ease;
+}
+
+/* 滑鼠移入背景變化 */
+#s10 .s10-job:hover::before {
+    background-color: rgba(43, 27, 18, 0.22);
+}
+
+#s10 .s10-job>.row {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ========================================
+   職缺資訊卡片
+======================================== */
+
+#s10 .s10-card {
+    position: relative;
+
+    background-color: rgba(43, 27, 18, 0.84);
+    color: var(--career-white);
+
+    backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-top: 4px solid var(--career-accent);
+    border-radius: 12px;
+
+    padding: 35px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.28);
+
+    transition: all 0.35s ease;
+}
+
+#s10 .s10-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.38);
+
+    border-color: var(--career-gold);
+}
+
+
+/* ========================================
+   熱門職缺標籤
+======================================== */
+
+#s10 .s10-badge {
+    display: inline-flex;
+    align-items: center;
+
+    background-color: var(--career-gold);
+    color: var(--career-primary);
+
+    padding: 7px 15px;
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   職缺名稱
+======================================== */
+
+/* 英文職缺名稱 */
+#s10 .s10-job-en {
+    color: #F6C36B;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+/* 中文職缺名稱 */
+#s10 .s10-job-title {
+    color: var(--career-white);
+
+    font-size: clamp(26px, 3vw, 34px);
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+/* 職缺裝飾線 */
+#s10 .s10-card-line {
+    width: 45px;
+    height: 3px;
+
+    background-color: var(--career-gold);
+    border-radius: 10px;
+
+    margin-bottom: 20px;
+
+    transition: width 0.35s ease;
+}
+
+#s10 .s10-card:hover .s10-card-line {
+    width: 85px;
+}
+
+/* 職缺介紹文字 */
+#s10 .s10-job-description {
+    color: #F3EAE0;
+
+    font-size: 15px;
+    line-height: 1.9;
+    letter-spacing: 1px;
+
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   工作條件列表
+======================================== */
+
+#s10 .s10-job-list {
+    list-style: none;
+
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+#s10 .s10-job-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    color: #FAF6F0;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+#s10 .s10-job-list li:last-child {
+    border-bottom: none;
+}
+
+#s10 .s10-job-list li i {
+    color: var(--career-gold);
+    flex-shrink: 0;
+
+    margin-top: 5px;
+}
+
+
+/* ========================================
+   招募特色標籤
+======================================== */
+
+#s10 .s10-tag {
+    display: inline-block;
+
+    color: #F6C36B;
+    background-color: rgba(242, 169, 59, 0.14);
+
+    border: 1px solid rgba(242, 169, 59, 0.45);
+    border-radius: 30px;
+
+    padding: 5px 13px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+#s10 .s10-tag:hover {
+    background-color: var(--career-gold);
+    color: var(--career-primary);
+}
+
+
+/* ========================================
+   立即應徵按鈕
+======================================== */
+
+#s10 .s10-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--career-white);
+    background-color: var(--career-accent);
+
+    border: 2px solid var(--career-accent);
+    border-radius: 6px;
+
+    padding: 12px 28px;
+
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    transition: all 0.3s ease;
+}
+
+#s10 .s10-btn:hover {
+    color: #F6C36B;
+    background-color: transparent;
+    border-color: #F6C36B;
+
+    transform: translateY(-3px);
+}
+
+#s10 .s10-btn i {
+    transition: transform 0.3s ease;
+}
+
+#s10 .s10-btn:hover i {
+    transform: translateX(5px);
+}
+
+
+/* ========================================
+   RWD 平板版
+======================================== */
+
+@media (max-width: 1199.98px) {
+
+    #s10 .s10-job {
+        padding: 35px 20px;
+    }
+
+    #s10 .s10-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 991.98px) {
+
+    #s10 .s10-job {
+        min-height: 700px;
+    }
+
+    #s10 .s10-card {
+        padding: 20px;
+    }
+
+    #s10 .s10-job-list li {
+        font-size: 13px;
+    }
+}
+
+
+/* ========================================
+   RWD 手機版
+======================================== */
+
+@media (max-width: 767.98px) {
+
+    #s10 {
+        padding-top: 50px;
+    }
+
+    #s10 .s10-title {
+        letter-spacing: 2px;
+    }
+
+    #s10 .s10-description {
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+    #s10 .s10-job {
+        min-height: auto;
+        padding: 40px 20px;
+    }
+
+    #s10 .s10-job-01 {
+        background-position: center;
+    }
+
+    #s10 .s10-card {
+        padding: 25px;
+    }
+
+    #s10 .s10-job-list li {
+        font-size: 14px;
+    }
+
+    #s10 .s10-btn {
+        width: 100%;
+    }
+}
+
+
+/* ========================================
+   減少動畫模式
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #s10 .s10-card,
+    #s10 .s10-card-line,
+    #s10 .s10-job::before,
+    #s10 .s10-tag,
+    #s10 .s10-btn,
+    #s10 .s10-btn i {
+        transition: none;
+    }
+
+    #s10 .s10-card:hover,
+    #s10 .s10-btn:hover,
+    #s10 .s10-btn:hover i {
+        transform: none;
+    }
+}
+
+/* ========================================
+   s11 頁尾與友站連結區塊
+======================================== */
+
+#s11 {
+    --footer-bg: #2B1B12;
+    --footer-border: rgba(242, 169, 59, 0.22);
+    --footer-accent: #D95338;
+    --footer-gold: #F2A93B;
+    --footer-text: #E6DDD4;
+    --footer-muted: #A8988A;
+
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    border-top: 4px solid var(--footer-accent);
+    padding-top: 50px;
+    padding-bottom: 25px;
+    font-size: 15px;
+}
+
+/* 品牌標誌區 */
+#s11 .s11-brand {
+    font-size: 22px;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#s11 .s11-brand i {
+    color: var(--footer-gold);
+}
+
+#s11 .s11-desc {
+    color: var(--footer-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* 區塊小標題 */
+#s11 .s11-heading {
+    color: var(--footer-gold);
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+}
+
+/* 連結清單 */
+#s11 .s11-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#s11 .s11-nav li {
+    margin-bottom: 10px;
+}
+
+#s11 .s11-nav .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 2px 0;
+    color: var(--footer-text);
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+
+#s11 .s11-nav .nav-link i {
+    color: var(--footer-accent);
+    font-size: 12px;
+    transition: transform 0.25s ease;
+}
+
+#s11 .s11-nav .nav-link:hover,
+#s11 .s11-nav .nav-link.active {
+    color: var(--footer-gold);
+}
+
+#s11 .s11-nav .nav-link:hover i {
+    transform: translateX(4px);
+}
+
+/* 聯絡資訊列表 */
+#s11 .s11-info {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#s11 .s11-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--footer-text);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+#s11 .s11-info li i {
+    color: var(--footer-gold);
+    margin-top: 4px;
+    width: 16px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* 底部版權列 */
+#s11 .s11-bottom {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid var(--footer-border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    color: var(--footer-muted);
+}
+
+#s11 .s11-powerby {
+    color: var(--footer-gold);
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* 回到頂部按鈕 */
+#s11 .s11-top-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgba(242, 169, 59, 0.14);
+    border: 1px solid rgba(242, 169, 59, 0.4);
+    color: var(--footer-gold);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#s11 .s11-top-btn:hover {
+    background-color: var(--footer-accent);
+    border-color: var(--footer-accent);
+    color: #ffffff;
+}
+
+@media (max-width: 767.98px) {
+    #s11 {
+        padding-top: 40px;
+    }
+
+    #s11 .s11-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* ========================================
+   s03 輪播背景圖防重複與直向圖融合設定
+======================================== */
+#s03 .carousel-item {
+    background-color: #2B1B12;
+    /* 以烘焙深棕填補左側留白 */
+    background-size: contain !important;
+    /* 完整呈現直向圖片全貌 */
+    background-repeat: no-repeat !important;
+    /* 關鍵：關閉右側重複平鋪 */
+    background-position: right center !important;
+    /* 圖片靠右對齊，避開左側文字區 */
+}
+
+/* 強化遮罩：讓左側深棕底色與右側直向圖片邊緣無縫融合 */
+#s03 .carousel-mask {
+    background: linear-gradient(90deg,
+            rgba(43, 27, 18, 1) 0%,
+            rgba(43, 27, 18, 0.96) 42%,
+            rgba(43, 27, 18, 0.45) 62%,
+            rgba(43, 27, 18, 0.05) 100%) !important;
+}
+
+/* 手機版螢幕較窄時恢復滿版 cover */
+@media screen and (max-width: 768px) {
+    #s03 .carousel-item {
+        background-size: cover !important;
+        background-position: center !important;
+    }
+}

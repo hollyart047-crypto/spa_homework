@@ -1,0 +1,1617 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPA練習 - 烹飪教學班官方網站</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/myall.css">
+    <link rel="stylesheet" href="css/animate.min.css">
+    <link rel="stylesheet" href="css/new.css">
+</head>
+
+<body>
+    <!-- s01 社群連結 -->
+    <section id="s01" class="bg-secondary py-2">
+        <div class="container">
+            <div class="text-end">
+                <i class="fa-brands fa-square-facebook text-primary fa-2x"></i>
+                <i class="fa-brands fa-square-x-twitter fa-2x"></i>
+                <i class="fa-brands fa-instagram fa-2x text-danger"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- s02 選單 navbar -->
+    <section id="s02" class="bg-dark">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">
+                        <i class="fa-solid fa-cookie-bite fa-3x text-warning wow animate__rotateInDownLeft"
+                            data-wow-duration="1s"></i>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">
+                                    <i class="fa-solid fa-house text-primary"></i>首頁
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"><i class="fa-solid fa-circle-info text-primary"></i>關於我們
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"><i
+                                        class="fa-solid fa-school-flag text-primary"></i>課程介紹</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"><i
+                                        class="fa-solid fa-user-graduate text-primary"></i>師資介紹</a>
+                            </li>
+                        </ul>
+                        <div>
+                            <button class="btn btn-warning wow animate__heartBeat" data-bs-toggle="modal"
+                                data-bs-target="#registerModal" data-wow-duration=2s" data-wow-delay="0s"
+                                data-wow-iteration="2"><i class="fa-solid fa-user-plus"></i>註冊</button>
+                            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#loginModal"><i
+                                    class="fa-solid fa-right-to-bracket"></i>登入</button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </section>
+
+
+    <!-- registerModal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true"
+        data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+                <div class="modal-header text-bg-warning">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">會員註冊</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="mb-3">
+                                <label for="username" class="form-label">帳號</label>
+                                <input type="text" class="form-control" name="" id="username">
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">密碼</label>
+                                <input type="password" class="form-control" name="" id="password">
+                            </div>
+                            <div class="mb-3">
+                                <label for="retype-password" class="form-label">確認密碼</label>
+                                <input type="password" class="form-control" name="" id="retype-password">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" name="" id="email">
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="h2">會員守則</div>
+
+                            <p>一、會員註冊與帳號管理：會員應提供正確且完整的個人資料進行註冊，並妥善保管個人帳號及密碼。若發現帳號遭他人冒用或有任何異常情形，應立即通知本補習班處理。</p>
+
+                            <p>二、個人資料保護：本補習班重視會員個人資料與隱私權，僅於課程服務、會員管理、活動通知及相關業務所需範圍內蒐集、處理及利用個人資料，並依相關法令規定辦理。</p>
+
+                            <p>三、會員使用規範：會員不得利用本網站從事任何違法行為、散布不實資訊、惡意攻擊系統或侵害他人權益之行為。如有違反情形，本補習班得視情節暫停或終止會員使用權限。</p>
+
+                            <p>四、課程與服務說明：本網站所提供之課程資訊、招生公告、活動內容及相關服務，均以補習班最新公告為準。如有課程異動、時間調整或其他相關變更，本補習班將適時公告或通知會員。</p>
+
+                            <p>五、條款修改與同意：本補習班保留修改會員守則及網站服務內容之權利，修改後將公告於網站。會員於註冊或持續使用本網站服務前，應詳閱並了解相關條款。如有疑問，歡迎透過官方聯絡管道洽詢。
+                            </p>
+                            <div class="form-check form-switch">
+                                <input type="checkbox" name="" id="" class="form-check-input">
+                                <label for="" class="form-check-label">不同意</label>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="modal-footer d-flex">
+                    <a href="#" class="me-auto text-decoration-none" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">已有帳號，登入去。</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="button" class="btn btn-primary">確認送出</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- loginModal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true"
+        data-bs-backdrop="static">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header text-bg-success">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">會員登入</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="username" class="form-label">帳號</label>
+                        <input type="text" class="form-control" name="" id="username">
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">密碼</label>
+                        <input type="password" class="form-control" name="" id="password">
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="me-auto text-decoration-none" data-bs-toggle="modal"
+                        data-bs-target="#registerModal">還沒有帳號，註冊新帳號。</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="button" class="btn btn-primary">確認送出</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- s03 carousel 幻燈片效果 -->
+    <section id="s03">
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <!-- 第一張：品牌主打與全方位課程招生 -->
+                <div class="carousel-item bg-img active"
+                    style="background-image: url(img/pexels-shvetsa-5964492.jpg); height: 88vh;">
+
+                    <div class="carousel-mask"></div>
+
+                    <div class="carousel-caption banner-caption wow animate__zoomInUp" data-wow-duration="0.8s"
+                        data-wow-delay="0s" data-wow-iteration="1">
+
+                        <div class="banner-subtitle mb-3">
+                            <i class="fa-solid fa-utensils me-2"></i>
+                            2026 全新料理學期｜熱烈招生中
+                        </div>
+
+                        <h2 class="banner-title mb-4">
+                            品味職人手藝<br>
+                            <span>烹出美味人生</span>
+                        </h2>
+
+                        <p class="banner-description mb-4">
+                            從零基礎刀工火候到專業證照實戰，完整涵蓋中式料理、
+                            異國西餐、法式烘焙與咖啡飲品調配。
+                            透過主廚手把手指導與一人一機實作訓練，
+                            培養餐飲創業與就業的核心實力，
+                            讓對料理的熱愛成為職涯的起點。
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3">
+                            <button class="btn banner-btn-primary" data-bs-toggle="modal"
+                                data-bs-target="#registerModal">
+                                <i class="fa-solid fa-user-plus me-2"></i>
+                                立即加入會員
+                            </button>
+
+                            <a href="#s08" class="btn banner-btn-outline ">
+                                探索熱門課程
+                                <i class="fa-solid fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- 第二張：證照考照保證班 -->
+                <div class="carousel-item bg-img" style="background-image: url(img/bread02.jpg); height: 88vh;">
+
+                    <div class="carousel-mask"></div>
+
+                    <div class="carousel-caption banner-caption">
+
+                        <div class="banner-subtitle mb-3 ">
+                            <i class="fa-solid fa-award me-2"></i>
+                            國家級技術士｜高錄取率考照班
+                        </div>
+
+                        <h2 class="banner-title mb-4">
+                            中餐西餐烘焙<br>
+                            <span>證照一次過關</span>
+                        </h2>
+
+                        <p class="banner-description mb-4">
+                            針對中餐烹調、西餐烹調與烘焙食品乙丙級檢定設計，
+                            完整解析指定題組與評分關鍵。搭配比照國家考場的專業廚房設備，
+                            考前模擬實戰演練，助你自信取得餐飲專業認證。
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="#s09" class="btn banner-btn-primary">
+                                <i class="fa-solid fa-calendar-check me-2"></i>
+                                預約免費試聽
+                            </a>
+
+                            <a href="#s08" class="btn banner-btn-outline">
+                                查看考照課表
+                                <i class="fa-solid fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- 第三張：法式甜點與創業實戰班 -->
+                <div class="carousel-item bg-img"
+                    style="background-image: url(img/pexels-anete-lusina-14800885.jpg); height: 88vh;">
+
+                    <div class="carousel-mask"></div>
+
+                    <div class="carousel-caption banner-caption">
+
+                        <div class="banner-subtitle mb-3">
+                            <i class="fa-solid fa-cake-candles me-2"></i>
+                            人氣甜點烘焙｜小班制精緻教學
+                        </div>
+
+                        <h2 class="banner-title mb-4">
+                            法式精品甜點<br>
+                            <span>打造專屬品牌</span>
+                        </h2>
+
+                        <p class="banner-description mb-4">
+                            嚴選進口天然奶油與在地小農食材，從經典可麗露、千層派到造型蛋糕，
+                            深入傳授配方比例調整、成本計算與商業擺盤美學，
+                            陪伴你從廚房新手邁向個人工作室創業之路。
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3">
+                            <button class="btn banner-btn-primary" data-bs-toggle="modal"
+                                data-bs-target="#registerModal">
+                                <i class="fa-solid fa-fire-burner me-2"></i>
+                                領取課程優惠
+                            </button>
+
+                            <a href="#s07" class="btn banner-btn-outline">
+                                認識主廚團隊
+                                <i class="fa-solid fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- s04 counterup 品牌歷程與教學成果 -->
+
+    <!-- s04 counterup 品牌歷程與教學成果 AI -->
+    <section id="s04">
+        <div class="row g-0">
+
+            <!-- 左側品牌形象圖片 -->
+            <div class="col-md-4 bg-img about-image wow animate__fadeInLeft" data-wow-duration="1.5s"
+                data-wow-delay="0s" data-wow-iteration="1"
+                style="background-image: url(img/pexels-nano-erdozain-120534369-37888513.jpg);">
+
+                <div class="about-image-mask"></div>
+
+                <div class="about-image-content">
+                    <i class="fa-solid fa-utensils fa-4x mb-3"></i>
+                    <div class="display-4 fw-900">SINCE 2020</div>
+                    <div class="h4">職人廚藝・美味傳承</div>
+                </div>
+
+            </div>
+
+            <!-- 右側品牌介紹 -->
+            <div class="col-md-8 about-content">
+
+                <div class="about-subtitle mb-3">
+                    <i class="fa-solid fa-circle-info me-2"></i>
+                    ABOUT US — 關於我們
+                </div>
+
+                <div class="about-title">
+                    自西元 2020 年起
+                </div>
+
+                <div class="about-title mb-4">
+                    深耕台中・<span>成就餐飲職人</span>
+                </div>
+
+                <div class="about-description">
+
+                    <p>
+                        自2020年成立以來，我們秉持職人精神與實作導向的教學理念，
+                        致力於培育具備專業廚藝與創業實力的餐飲人才，
+                        打造比照國家考場規格的現代化料理學習環境。
+                    </p>
+
+                    <p>
+                        課程涵蓋中式料理、異國西餐、法式甜點烘焙、
+                        咖啡飲品調配及餐飲技術士證照檢定，
+                        透過循序漸進的拆解教學，協助學員打下扎實的刀工與火候基礎。
+                    </p>
+
+                    <p>
+                        匯集具備星級飯店與業界資歷的主廚師資，
+                        結合一人一機實作與商業菜單演練，
+                        讓學員不僅學會標準配方，更能掌握食材特性與獨立出餐的能力。
+                    </p>
+
+                    <p>
+                        我們相信料理是傳遞幸福的起點，
+                        透過系統化的課程規劃與創業輔導，
+                        陪伴每一位學員實現心中藍圖，烹出專屬的美味篇章。
+                    </p>
+
+                </div>
+
+                <!-- 教學成果 -->
+                <div class="row g-3 mt-4">
+
+                    <!-- 成果01 -->
+                    <div class="col-6 col-lg-3">
+                        <div class="achievement-item">
+
+                            <i class="fa-solid fa-users achievement-icon"></i>
+
+                            <div class="achievement-title">
+                                累計培訓學員
+                            </div>
+
+                            <div class="achievement-number">
+                                <span class="counter01">3500</span>
+                                <span class="achievement-unit">位</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- 成果02 -->
+                    <div class="col-6 col-lg-3">
+                        <div class="achievement-item">
+
+                            <i class="fa-solid fa-fire-burner achievement-icon"></i>
+
+                            <div class="achievement-title">
+                                精選料理課程
+                            </div>
+
+                            <div class="achievement-number">
+                                <span class="counter02">80</span>
+                                <span class="achievement-unit">門</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- 成果03 -->
+                    <div class="col-6 col-lg-3">
+                        <div class="achievement-item">
+
+                            <i class="fa-solid fa-star achievement-icon"></i>
+
+                            <div class="achievement-title">
+                                星級主廚團隊
+                            </div>
+
+                            <div class="achievement-number">
+                                <span class="counter03">35</span>
+                                <span class="achievement-unit">位</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- 成果04 -->
+                    <div class="col-6 col-lg-3">
+                        <div class="achievement-item">
+
+                            <i class="fa-solid fa-award achievement-icon"></i>
+
+                            <div class="achievement-title">
+                                證照考取通過率
+                            </div>
+
+                            <div class="achievement-number">
+                                <span class="counter04">96</span>
+                                <span class="achievement-unit">%</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- s05 企業精神 -->
+    <!-- <section id="s05" class="bg-info py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <i class="fa-solid fa-microscope fa-6x text-warning"></i>
+                    <div class="h1 fw-900 my-3 text-success">企業精神標語01</div>
+                    <p>內文產生80個字</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fa-solid fa-microscope fa-6x text-warning"></i>
+                    <div class="h1 fw-900 my-3 text-success">企業精神標語01</div>
+                    <p>內文產生80個字</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fa-solid fa-microscope fa-6x text-warning"></i>
+                    <div class="h1 fw-900 my-3 text-success">企業精神標語01</div>
+                    <p>內文產生80個字</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- s05 企業精神 AI01 -->
+    <!-- 補足內文 並配適合的配色，本section為企業精神區塊，為 XX補習班官方網站的某一個section -->
+
+    <section id="s05" class="py-5" style="background-color: #FAF6F0;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="fw-bold mb-2" style="color: #D95338; letter-spacing: 3px;">OUR CORE VALUES</div>
+                <h2 class="fw-bold" style="color: #2B1B12;">我們的教學理念與精神</h2>
+                <p style="color: #635347;">
+                    以料理為初心，以實作為核心，陪伴每一位熱愛美食的學員築夢踏實。
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- 核心價值 01 -->
+                <div class="col-md-4 text-center wow animate__shakeY" data-wow-duration="1s" data-wow-delay="0s"
+                    data-wow-iteration="1">
+                    <div class="p-4 h-100 bg-white rounded-4 shadow-sm" style="border-bottom: 4px solid #D95338;">
+                        <i class="fa-solid fa-fire-burner fa-4x mb-3" style="color: #D95338;"></i>
+                        <div class="h2 fw-bold my-3" style="color: #2B1B12;">職人親授</div>
+                        <p class="lh-lg mb-0" style="color: #635347;">
+                            禮聘具備星級飯店與業界實戰資歷的主廚親自執教，結合系統化食譜拆解與一人一機實作演練。從食材挑選、刀工處理到火候掌控，透過循序漸進的指導建立扎實廚藝基礎，讓零基礎新手也能自信掌握料理精髓。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 核心價值 02 -->
+                <div class="col-md-4 text-center wow animate__shakeY" data-wow-duration="1s" data-wow-delay="0.8s"
+                    data-wow-iteration="1">
+                    <div class="p-4 h-100 bg-white rounded-4 shadow-sm" style="border-bottom: 4px solid #F2A93B;">
+                        <i class="fa-solid fa-bowl-food fa-4x mb-3" style="color: #F2A93B;"></i>
+                        <div class="h2 fw-bold my-3" style="color: #2B1B12;">用心陪伴</div>
+                        <p class="lh-lg mb-0" style="color: #635347;">
+                            我們深信每位學員都有獨特的味覺天賦與學習節奏。採小班制精緻教學，主廚隨時在旁關注操作細節，針對個別盲點即時調整與鼓勵。在溫暖、安全且充滿香氣的專業廚房裡，陪伴你突破瓶頸、累積成就感。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 核心價值 03 -->
+                <div class="col-md-4 text-center wow animate__shakeY" data-wow-duration="1s" data-wow-delay="1.6s"
+                    data-wow-iteration="1">
+                    <div class="p-4 h-100 bg-white rounded-4 shadow-sm" style="border-bottom: 4px solid #D95338;">
+                        <i class="fa-solid fa-award fa-4x mb-3" style="color: #D95338;"></i>
+                        <div class="h2 fw-bold my-3" style="color: #2B1B12;">成就夢想</div>
+                        <p class="lh-lg mb-0" style="color: #635347;">
+                            烹飪教育不只是學會一道菜，更是培養開創事業的專業實力。無論你的目標是考取國家餐飲技術士證照、經營個人甜點工作室，或為家人端出暖心佳餚，我們提供完整的檢定輔導與創業諮詢，助你烹出理想未來。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- s06 經營理念 -->
+    <!-- <section id="s06" class="position-relative">
+        <div class="row">
+            <div class="col-md-5 position-absolute top-0 bottom-0 d-none d-md-block"
+                style="background-image: url(images/ch9-SPA06.avif);"></div>
+        </div>
+        <div class="container">
+            <div class="row justify-content-end">
+                <div class="col-md-7 py-5">
+                    <div class="h2 fw-900 text-center">創進與進化</div>
+                    <p>內文大約300字
+                    </p>
+                    <button class="btn btn-warning">查看更多</button>
+
+                    <div class="row mt-3">
+                        <div class="col-md-6">
+                            <div class="h3">企業精神標題01</div>
+                            <p>內文80字</p>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="h3">企業精神標題02</div>
+                            <p>內文80字</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+    <!-- s06 經營理念AI  -->
+    <section id="s06" class="position-relative">
+
+        <!-- 左側形象圖片 -->
+        <div class="row g-0">
+            <div class="col-md-5 position-absolute top-0 bottom-0 d-none d-md-block s06-image wow animate__fadeInLeft"
+                data-wow-duration="1.5s" data-wow-delay="0s" data-wow-iteration="1">
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row justify-content-end">
+                <div class="col-md-7 py-5 s06-content">
+
+                    <!-- 主標題 -->
+                    <div class="s06-heading text-center mb-4">
+                        <span class="s06-subtitle">OUR PHILOSOPHY</span>
+                        <div class="h2 fw-bold s06-title">傳承與創新</div>
+                        <div class="s06-line"></div>
+                    </div>
+
+                    <!-- 經營理念 -->
+                    <p class="s06-description">
+                        烹飪不只是食譜的複製，更是將對食材的敬意、火候的拿捏與生活溫度融入每一道料理的藝術。XX烹飪補習班秉持「職人匠心、實作精進、美味傳承」的辦學理念，持續升級專業廚房設備與課程內容，打造兼具衛生安全與溫馨氛圍的學習空間。我們深信，每位走進廚房的學員都擁有獨特的味覺敏銳度，因此透過星級主廚親授、系統化步驟拆解與全實作演練，協助學員打下扎實的刀工、調味與烘焙基本功。
+                        <br><br>
+                        面對日新月異的餐飲潮流，我們在保留傳統經典手藝的同時，不斷研發結合當代美學與健康飲食趨勢的新穎菜色，讓料理技巧不再只是紙上談兵，而能真正端上餐桌、轉化為創業與職涯的競爭力。從家常美味到國家級證照檢定，從個人興趣培養到商業菜單設計，我們始終以學員需求為核心，陪伴每一次翻鍋與出爐的感動。
+                    </p>
+
+                    <!-- 查看更多 -->
+                    <div class="text-center text-md-start mt-4">
+                        <a href="#s08" class="btn s06-btn">
+                            探索熱門課程
+                            <span>→</span>
+                        </a>
+                    </div>
+
+                    <!-- 企業精神 -->
+                    <div class="row mt-5 g-4">
+
+                        <div class="col-md-6">
+                            <div class="s06-card h-100">
+                                <div class="s06-card-number">01</div>
+                                <div class="h4 s06-card-title">
+                                    嚴選食材・匠心實作
+                                </div>
+                                <p>
+                                    我們堅持好料理始於對食材與細節的講究。課堂嚴選新鮮在地農產與進口優質原物料，搭配一人一機獨立操作台，讓每位學員都能從備料、烹調到擺盤親手完成，在反覆實作中累積最真實的料理手感與自信。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="s06-card h-100">
+                                <div class="s06-card-number">02</div>
+                                <div class="h4 s06-card-title">
+                                    經典底蘊・風味創新
+                                </div>
+                                <p>
+                                    餐飲技藝需要扎實根基與創意火花並進。我們將傳統中餐、西餐與法式烘焙精髓系統化傳授，同時融入現代擺盤美學與市場熱門風味，定期更新季節限定菜單，幫助學員靈活運用配方，開創專屬的餐飲特色。
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- s07 團隊介紹 -->
+    <!-- <section id="s07">
+        <div class="display-3 text-primary fw-900 text-center my-3">團隊介紹</div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mt-3 d-flex">
+                    <div class="bg-img"
+                        style="background-image: url(images/user01.avif); height: 200px; width: 200px; border-radius: 10%;">
+                    </div>
+                    <div class="ms-4">
+                        <div class="h2 text-danger fw-900 text-center">XXX講師</div>
+                        <p>專業能力介紹，使用條列式....</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mt-3 d-flex">
+                    <div class="bg-img"
+                        style="background-image: url(images/user02.avif); height: 200px; width: 200px; border-radius: 10%;">
+                    </div>
+                    <div class="ms-4">
+                        <div class="h2 text-danger fw-900 text-center">專案設計師</div>
+                        <p>專業能力介紹，使用條列式....</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mt-3 d-flex">
+                    <div class="bg-img"
+                        style="background-image: url(images/user03.avif); height: 200px; width: 200px; border-radius: 10%;">
+                    </div>
+                    <div class="ms-4">
+                        <div class="h2 text-danger fw-900 text-center">專案設計師</div>
+                        <p>專業能力介紹，使用條列式....</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mt-3 d-flex">
+                    <div class="bg-img"
+                        style="background-image: url(images/user04.avif); height: 200px; width: 200px; border-radius: 10%;">
+                    </div>
+                    <div class="ms-4">
+                        <div class="h2 text-danger fw-900 text-center">專案設計師</div>
+                        <p>專業能力介紹，使用條列式....</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+    <!-- s07 專業師資與團隊介紹 -->
+    <section id="s07">
+        <div class="container">
+
+            <!-- 區塊標題 -->
+            <div class="s07-heading text-center mb-5">
+
+                <div class="s07-subtitle">
+                    OUR CULINARY TEAM
+                </div>
+
+                <h2 class="s07-title">
+                    星級主廚・職人團隊
+                </h2>
+
+                <div class="s07-line"></div>
+
+                <p class="s07-description mt-4">
+                    匯集星級飯店行政主廚、法式甜點師與餐飲創業顧問，
+                    以深厚實戰功力與教學熱忱陪伴每一位學員，
+                    打造與餐飲業界無縫接軌的專業廚房。
+                </p>
+
+            </div>
+
+            <!-- 團隊成員 -->
+            <div class="row g-4">
+
+                <!-- 團隊成員 01 -->
+                <div class="col-lg-6 wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0s"
+                    data-wow-iteration="1">
+                    <div class="s07-card">
+                        <div class="s07-image">
+                            <div class="bg-img s07-photo" style="background-image: url(img/chef01.jpg);">
+                            </div>
+
+                            <div class="s07-image-label">
+                                EXECUTIVE CHEF
+                            </div>
+                        </div>
+                        <div class="s07-content">
+                            <div class="s07-role">
+                                <i class="fa-solid fa-fire-burner me-2"></i>
+                                CHINESE &amp; ASIAN CUISINE CHEF
+                            </div>
+                            <h3 class="s07-name">
+                                中餐烹調首席主廚
+                            </h3>
+                            <div class="s07-card-line"></div>
+                            <p class="s07-intro">
+                                擁有二十年五星級飯店與台菜餐廳掌勺資歷，
+                                專精傳統宴席大菜拆解與國家證照考題指導。
+                            </p>
+                            <ul class="s07-skills">
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    中餐烹調乙／丙級技術士檢定輔導
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    職人級刀工技法與火候調味掌控
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    經典台菜與創意中式料理研發
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 團隊成員 02 -->
+                <div class="col-lg-6 wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0s"
+                    data-wow-iteration="1">
+                    <div class="s07-card">
+
+                        <div class="s07-image">
+                            <div class="bg-img s07-photo" style="background-image: url(img/chef02.jpg);">
+                            </div>
+
+                            <div class="s07-image-label">
+                                PASTRY CHEF
+                            </div>
+                        </div>
+
+                        <div class="s07-content">
+
+                            <div class="s07-role">
+                                <i class="fa-solid fa-cake-candles me-2"></i>
+                                FRENCH PASTRY &amp; BAKERY CHEF
+                            </div>
+
+                            <h3 class="s07-name">
+                                法式烘焙甜點主廚
+                            </h3>
+
+                            <div class="s07-card-line"></div>
+
+                            <p class="s07-intro">
+                                旅法藍帶廚藝學院背景，擅長融合天然食材與精緻美學，
+                                帶領學員掌握穩定出爐的烘焙科學。
+                            </p>
+
+                            <ul class="s07-skills">
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    烘焙食品麵包／西點蛋糕證照培訓
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    法式塔派、千層酥皮與常溫甜點實作
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    天然酵母發酵管理與配方比例調整
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 團隊成員 03 -->
+                <div class="col-lg-6 wow animate__fadeInUp" data-wow-duration="2s" data-wow-delay="0s"
+                    data-wow-iteration="1">
+                    <div class="s07-card">
+
+                        <div class="s07-image">
+                            <div class="bg-img s07-photo" style="background-image: url(img/chef03.jpg);">
+                            </div>
+
+                            <div class="s07-image-label">
+                                WESTERN CHEF
+                            </div>
+                        </div>
+
+                        <div class="s07-content">
+
+                            <div class="s07-role">
+                                <i class="fa-solid fa-utensils me-2"></i>
+                                WESTERN CUISINE SPECIALIST
+                            </div>
+
+                            <h3 class="s07-name">
+                                異國西餐料理主廚
+                            </h3>
+
+                            <div class="s07-card-line"></div>
+
+                            <p class="s07-intro">
+                                曾任知名義法餐酒館主廚，將歐陸經典烹調技藝系統化，
+                                協助學員做出餐廳水準的精緻排餐與醬汁。
+                            </p>
+
+                            <ul class="s07-skills">
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    西餐烹調乙／丙級考照實務演練
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    舒肥低溫烹調、肉品熟成與高湯醬汁
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    現代西餐擺盤美學與餐酒搭配設計
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 團隊成員 04 -->
+                <div class="col-lg-6 wow animate__fadeInUp" data-wow-duration="2s" data-wow-delay="0s"
+                    data-wow-iteration="1">
+                    <div class="s07-card">
+
+                        <div class="s07-image">
+                            <div class="bg-img s07-photo" style="background-image: url(img/chef04.jpg);">
+                            </div>
+
+                            <div class="s07-image-label">
+                                BRAND CONSULTANT
+                            </div>
+                        </div>
+
+                        <div class="s07-content">
+
+                            <div class="s07-role">
+                                <i class="fa-solid fa-store me-2"></i>
+                                CULINARY STARTUP CONSULTANT
+                            </div>
+
+                            <h3 class="s07-name">
+                                餐飲創業輔導顧問
+                            </h3>
+
+                            <div class="s07-card-line"></div>
+
+                            <p class="s07-intro">
+                                具備多家連鎖餐飲與個人烘焙品牌輔導經驗，
+                                協助學員將好手藝轉化為具獲利能力的餐飲事業。
+                            </p>
+
+                            <ul class="s07-skills">
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    個人甜點工作室與餐廳開業規劃
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    食材成本精算、定價策略與菜單設計
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    食品衛生法規、動線配置與品牌行銷
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- s08 課程方案介紹 -->
+    <!-- <section id="s08" class="position-relative">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7">
+                    <dl class="row">
+                        <dt class="col-sm-3">課程方案介紹</dt>
+                        <dd class="col-sm-9">A description list is perfect for defining terms.</dd>
+
+                        <dt class="col-sm-3">方案內容</dt>
+                        <dd class="col-sm-9">
+                            <p>Definition for the term.</p>
+                            <p>And some more placeholder definition text.</p>
+                        </dd>
+
+                        <dt class="col-sm-3">價格</dt>
+                        <dd class="col-sm-9">This definition is short, so no extra paragraphs or anything.</dd>
+
+                        <dt class="col-sm-3 text-truncate">Truncated term is truncated</dt>
+                        <dd class="col-sm-9">This can be useful when space is tight. Adds an ellipsis at the end.</dd>
+
+                        <dt class="col-sm-3">Nesting</dt>
+                        <dd class="col-sm-9">
+                            <dl class="row">
+                                <dt class="col-sm-4">Nested definition list</dt>
+                                <dd class="col-sm-8">I heard you like definition lists. Let me put a definition list
+                                    inside your definition list.</dd>
+                            </dl>
+                        </dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div class="row justify-content-end">
+            <div class="col-md-5 position-absolute top-0 bottom-0 bg-img d-none d-md-block"
+                style="background-image: url(images/ch9-SPA10.avif);"></div>
+        </div>
+    </section> -->
+
+
+    <!-- s08 課程方案介紹 AI -->
+    <section id="s08" class="position-relative">
+
+        <!-- 右側課程形象圖片 -->
+        <div class="s08-image bg-img" style="background-image: url(img/cupcake01.jpg);">
+            <div class="s08-image-mask"></div>
+            <div class="s08-image-content">
+                <i class="fa-solid fa-utensils fa-4x mb-4"></i>
+                <div class="s08-image-subtitle">
+                    COOK WITH PASSION, MASTER THE CRAFT
+                </div>
+                <div class="s08-image-title">
+                    廚藝成就實力<br>
+                    美味開創未來
+                </div>
+                <div class="s08-image-line"></div>
+                <p>
+                    從零基礎刀工到主廚級實戰，<br>
+                    讓每一次下廚都成為創業的新起點。
+                </p>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                <!-- 左側課程介紹 -->
+                <div class="col-md-7 s08-content wow animate__fadeInLeft" data-wow-duration="1s" data-wow-delay="0s"
+                    data-wow-iteration="1">
+                    <!-- 區塊標題 -->
+                    <div class="s08-heading mb-4 ">
+                        <div class="s08-subtitle">
+                            OUR CULINARY PROGRAM
+                        </div>
+                        <h2 class="s08-title">
+                            職人廚藝・證照創業
+                        </h2>
+                        <div class="s08-line"></div>
+                    </div>
+
+                    <!-- 課程介紹文案 -->
+                    <p class="s08-description">
+                        因應精緻餐飲與烘焙創業市場蓬勃發展，
+                        我們規劃系統化的全方位料理培訓方案，
+                        結合食材學理、一人一機實作與考場模擬演練，
+                        協助學員建立具備業界競爭力的核心廚藝，
+                        開啟餐飲就業與個人品牌創業的無限可能。
+                    </p>
+
+                    <!-- 課程標籤 -->
+                    <div class="d-flex flex-wrap gap-2 mb-4">
+                        <span class="s08-tag">
+                            <i class="fa-solid fa-fire me-1"></i>
+                            熱門推薦
+                        </span>
+                        <span class="s08-tag">
+                            <i class="fa-solid fa-kitchen-set me-1"></i>
+                            零基礎適用
+                        </span>
+                        <span class="s08-tag">
+                            <i class="fa-solid fa-award me-1"></i>
+                            證照創業導向
+                        </span>
+                    </div>
+
+                    <!-- 課程名稱 -->
+                    <div class="s08-program-name">
+                        <i class="fa-solid fa-fire-burner me-2"></i>
+                        全方位職人廚藝與烘焙證照實戰班
+                    </div>
+
+                    <!-- 課程詳細資訊 -->
+                    <dl class="row s08-details">
+                        <!-- 課程特色 -->
+                        <dt class="col-sm-3">
+                            <i class="fa-solid fa-star"></i>
+                            課程特色
+                        </dt>
+                        <dd class="col-sm-9">
+                            結合中西餐料理技法、法式甜點烘焙與國家證照題組實戰，
+                            培養獨立出餐及商業菜單研發的能力。
+                        </dd>
+                        <!-- 適合對象 -->
+                        <dt class="col-sm-3">
+                            <i class="fa-solid fa-users"></i>
+                            適合對象
+                        </dt>
+                        <dd class="col-sm-9">
+                            料理零基礎新手、餐飲轉職人士、烘焙工作室創業者，
+                            以及希望考取國家餐飲技術士證照的學員。
+                        </dd>
+                        <!-- 課程內容 -->
+                        <dt class="col-sm-3">
+                            <i class="fa-solid fa-book-open"></i>
+                            方案內容
+                        </dt>
+                        <dd class="col-sm-9">
+                            <ul class="s08-course-list">
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    職人基本功：食材選購、刀工技法與火候調味學
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    中餐烹調實務：經典台菜、宴席料理與丙乙級題組解析
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    異國西餐料理：高湯醬汁熬製、肉品熟成與現代擺盤美學
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    法式烘焙甜點：塔派、千層酥皮與天然酵母麵包實作
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    飲品咖啡調配：義式濃縮萃取、拉花技巧與季節特調
+                                </li>
+
+                                <li>
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    創業實戰演練：食材成本精算、菜單設計與模擬考場檢定
+                                </li>
+                            </ul>
+                        </dd>
+
+                        <!-- 課程時數 -->
+                        <dt class="col-sm-3">
+                            <i class="fa-solid fa-clock"></i>
+                            課程時數
+                        </dt>
+                        <dd class="col-sm-9">
+                            <span class="s08-hours">360</span>
+                            小時全實作專業培訓（含高級新鮮食材費）
+                        </dd>
+                        <!-- 教學方式 -->
+                        <dt class="col-sm-3">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                            教學方式
+                        </dt>
+                        <dd class="col-sm-9">
+                            星級主廚示範講解、一人一機獨立操作、
+                            分組出餐演練與考前模擬評核。
+                        </dd>
+                        <!-- 課程資源 -->
+                        <dt class="col-sm-3">
+                            <i class="fa-solid fa-folder-open"></i>
+                            學習資源
+                        </dt>
+
+                        <dd class="col-sm-9">
+                            <dl class="row s08-nested-list">
+
+                                <dt class="col-sm-4">專屬食譜</dt>
+                                <dd class="col-sm-8">獨家標準化配方手冊與製程筆記</dd>
+
+                                <dt class="col-sm-4">考照輔導</dt>
+                                <dd class="col-sm-8">比照國家考場設備開放課後練功</dd>
+
+                                <dt class="col-sm-4">創業就業</dt>
+                                <dd class="col-sm-8">星級飯店媒合與個人工作室開業諮詢</dd>
+
+                            </dl>
+
+                        </dd>
+
+                    </dl>
+
+                    <!-- 課程費用與招生按鈕 -->
+                    <div class="s08-price-box">
+
+                        <div>
+
+                            <div class="s08-price-label">
+                                職人全修培訓方案（含食材與器具使用）
+                            </div>
+
+                            <div class="s08-original-price">
+                                原價 NT$ 68,000
+                            </div>
+
+                            <div class="s08-price">
+
+                                <span>NT$</span>
+
+                                49,800
+
+                                <small>元</small>
+
+                            </div>
+
+                            <div class="s08-price-note">
+                                <i class="fa-solid fa-circle-info me-1"></i>
+                                兩人同行或早鳥報名再享優惠，詳情請洽課程顧問
+                            </div>
+
+                        </div>
+
+                        <div class="s08-action">
+
+                            <button type="button" class="btn s08-btn" data-bs-toggle="modal"
+                                data-bs-target="#registerModal ">
+
+                                <i class="fa-solid fa-user-plus me-2"></i>
+                                立即加入會員
+                                <i class="fa-solid fa-arrow-right ms-2"></i>
+
+                            </button>
+
+                            <div class="s08-action-note">
+                                開啟你的職人料理旅程
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- s09 地圖和資料收集相關 -->
+    <section id="s09" class="py-5" style="background-color: #FAF6F0;">
+        <div class="container">
+            <!-- 區塊標題 -->
+            <div class="text-center mb-5">
+                <div class="fw-bold mb-2" style="color: #D95338; letter-spacing: 3px;">CONTACT &amp; CONSULTATION</div>
+                <h2 class="fw-bold" style="color: #2B1B12;">預約試聽・課程諮詢</h2>
+                <p style="color: #635347;">
+                    歡迎親臨專業廚房參觀體驗，或填寫表單由專人為您規劃專屬料理學習藍圖。
+                </p>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <!-- 左側 Google 地圖 -->
+                <div class="col-md-6">
+                    <div class="h-100 rounded-4 overflow-hidden shadow-sm bg-white p-2">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4328.776868047391!2d120.61008126462119!3d24.16987568815514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34693e048d342aa9%3A0x2b6f18a6783fa3b!2z5Yue5YuV6YOo5Yue5YuV5Yqb55m85bGV572y5Lit5b2w5oqV5YiG572y77yI6Ie65Lit6IG36KiT5bGA77yJ!5e0!3m2!1szh-TW!2stw!4v1796023213454!5m2!1szh-TW!2stw"
+                            width="100%" height="100%" style="border:0; min-height: 450px; border-radius: 12px;"
+                            allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    </div>
+                </div>
+                <!-- 右側課程諮詢表單 -->
+                <div class="col-md-6">
+                    <div class="h-100 bg-white p-4 p-lg-5 rounded-4 shadow-sm" style="border-top: 4px solid #D95338;">
+                        <div class="h4 fw-900 text-center mb-2" style="color: #2B1B12;">
+                            <i class="fa-solid fa-utensils me-2" style="color: #D95338;"></i>料理課程諮詢
+                        </div>
+                        <p class="text-center small mb-4" style="color: #635347;">
+                            填寫資料後，課程顧問將於 24 小時內與您聯繫安排試聽場次
+                        </p>
+
+                        <div class="mb-3">
+                            <label for="s09-username" class="form-label fw-bold" style="color: #5C3A21;">學員姓名</label>
+                            <input type="text" id="s09-username" class="form-control" placeholder="請輸入您的真實姓名">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="s09-num" class="form-label fw-bold" style="color: #5C3A21;">報名／同行人數</label>
+                            <input type="number" min="1" max="50" id="s09-num" class="form-control"
+                                placeholder="請輸入人數（兩人同行享早鳥優惠）">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="s09-select-course" class="form-label fw-bold"
+                                style="color: #5C3A21;">想諮詢的料理課程</label>
+                            <select name="course" id="s09-select-course" class="form-select form-select-lg">
+                                <option value="" class="text-center" selected disabled>---請選擇料理課程---</option>
+                                <option value="中餐烹調乙丙級證照班">中餐烹調乙／丙級證照班</option>
+                                <option value="異國西餐料理實戰班">異國西餐料理實戰班</option>
+                                <option value="法式烘焙與精品甜點班">法式烘焙與精品甜點班</option>
+                                <option value="義式咖啡拉花與飲品調配班">義式咖啡拉花與飲品調配班</option>
+                                <option value="全方位職人廚藝創業全修班">全方位職人廚藝創業全修班</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="s09-select-city" class="form-label fw-bold"
+                                style="color: #5C3A21;">希望上課縣市</label>
+                            <select name="city" id="s09-select-city" class="form-select form-select-lg">
+                                <option value="" class="text-center" selected disabled>---請選擇上課縣市---</option>
+                                <option value="臺中市">臺中市</option>
+                                <option value="臺北市">臺北市</option>
+                                <option value="桃園市">桃園市</option>
+                            </select>
+                        </div>
+
+                        <div class="text-end mt-4">
+                            <button type="reset" class="btn px-4 py-2 me-2"
+                                style="border: 1px solid #8C7A6B; color: #635347;">重新填寫</button>
+                            <button type="button" class="btn px-4 py-2 fw-bold text-white wow animate__heartBeat"
+                                data-wow-duration="1s" data-wow-delay="0s" data-wow-iteration="2"
+                                style="background-color: #D95338; border-color: #D95338;">送出諮詢</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- s10 徵才區塊 -->
+    <!-- 背景圖的規定 -->
+    <!-- <section id="s10">
+        <div class="row">
+            <div class="col-md-6"
+                style="background-image: url(images/ch9-SPA03.avif); height: 360px; background-size: cover; background-position: -300px 0;">
+                <div class="row justify-content-end">
+                    <div class="col-md-8 text-white m-4 p-4" style="background-color: rgba(0, 0, 0, 0.3);">
+                        <small class="badge text-bg-danger">加入我們</small>
+                        <div class="h3">課程規畫經理數名</div>
+                        <p>工作內容，薪水，學經歷等等，用條列式規定.....</p>
+                        <a href="#" class="btn btn-outline-danger">加入我們</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 bg-img" style="background-image: url(images/ch9-SPA05.avif); height: 360px;">
+                <div class="col-md-8 text-white m-4 p-4" style="background-color: rgba(0, 0, 0, 0.3);">
+                    <small class="badge text-bg-danger">加入我們</small>
+                    <div class="h3">業務經理數名</div>
+                    <p>工作內容，薪水，學經歷等等，用條列式規定.....</p>
+                    <a href="#" class="btn btn-outline-danger">加入我們</a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- s10 徵才招募區塊 AI -->
+    <!-- s10 徵才招募區塊（烹飪補習班版本） -->
+    <section id="s10">
+
+        <!-- 區塊標題 -->
+        <div class="container text-center">
+            <div class="s10-subtitle">JOIN OUR CULINARY TEAM</div>
+            <div class="s10-title">加入我們・共創美味未來</div>
+            <div class="s10-line"></div>
+            <p class="s10-description mt-4 mb-5">
+                料理不只是技藝的傳承，更是傳遞幸福與成就夢想的力量。
+                我們正在尋找熱愛美食、具教學熱忱與服務精神的夥伴，
+                一起打造最具專業影響力的職人烹飪與烘焙教育品牌。
+            </p>
+        </div>
+
+        <!-- 徵才內容 -->
+        <div class="row g-0 wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0s" data-wow-iteration="1">
+
+            <!-- 課程規劃經理 -->
+            <div class="col-md-6">
+                <div class="s10-job s10-job-01">
+
+                    <div class="row g-0 justify-content-end">
+                        <div class="col-xl-9 col-lg-11 col-12">
+
+                            <div class="s10-card">
+
+                                <span class="s10-badge">
+                                    <i class="fa-solid fa-fire-burner me-2"></i>
+                                    熱門職缺
+                                </span>
+
+                                <div class="s10-job-en">
+                                    CULINARY PROGRAM MANAGER
+                                </div>
+
+                                <div class="s10-job-title">
+                                    料理課程規劃經理
+                                </div>
+
+                                <div class="s10-card-line"></div>
+
+                                <p class="s10-job-description">
+                                    掌握當代餐飲與烘焙市場趨勢，整合星級主廚師資與食材設備資源，
+                                    打造兼具實戰性與市場吸引力的專業廚藝課程。
+                                </p>
+
+                                <!-- 工作條件 -->
+                                <ul class="s10-job-list">
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        工作內容：中西餐與烘焙課綱研發、主廚師資媒合及廚房教學品質管理
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        薪資待遇：月薪 45,000～65,000 元（視專案資歷核薪，享績效獎金）
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        學歷要求：大專院校以上（餐飲管理、食品營養或相關科系尤佳）
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        工作經驗：餐飲營運、廚藝教室或課程企劃相關經驗 3 年以上
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        加分條件：具備中餐／西餐／烘焙乙丙級技術士證照或考照輔導經驗
+                                    </li>
+                                </ul>
+
+                                <!-- 招募標籤 -->
+                                <div class="d-flex flex-wrap gap-2 mb-4">
+                                    <span class="s10-tag">全職工作</span>
+                                    <span class="s10-tag">餐飲教育</span>
+                                    <span class="s10-tag">免費進修福利</span>
+                                </div>
+
+                                <a href="#s09" class="btn s10-btn wow animate__heartBeat" data-wow-duration="1s"
+                                    data-wow-delay="0s" data-wow-iteration="3">
+                                    立即應徵
+                                    <i class="fa-solid fa-arrow-right ms-2"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 業務經理 -->
+            <div class="col-md-6">
+                <div class="s10-job s10-job-02">
+
+                    <div class="row g-0 justify-content-start">
+                        <div class="col-xl-9 col-lg-11 col-12">
+
+                            <div class="s10-card">
+
+                                <span class="s10-badge">
+                                    <i class="fa-solid fa-utensils me-2"></i>
+                                    熱門職缺
+                                </span>
+
+                                <div class="s10-job-en">
+                                    ENROLLMENT &amp; SALES MANAGER
+                                </div>
+
+                                <div class="s10-job-title">
+                                    課程顧問業務經理
+                                </div>
+
+                                <div class="s10-card-line"></div>
+
+                                <p class="s10-job-description">
+                                    深入了解學員考照與創業目標，提供專業廚藝學習規劃諮詢，
+                                    拓展餐飲企業包班合作，傳遞料理學習的美好價值。
+                                </p>
+
+                                <!-- 工作條件 -->
+                                <ul class="s10-job-list">
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        工作內容：學員試聽諮詢接待、企業廚藝包班開發與招生團隊帶領
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        薪資待遇：月薪 40,000～60,000 元（底薪加高額達成獎金，年薪看漲）
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        學歷要求：大專院校以上（不限科系，熱愛美食與料理文化者佳）
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        工作經驗：教育顧問、餐飲品牌或業務開發管理相關經驗 2 年以上
+                                    </li>
+                                    <li>
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        加分條件：具教育培訓產業、活動企劃或異業結盟拓展實務經驗
+                                    </li>
+                                </ul>
+
+                                <!-- 招募標籤 -->
+                                <div class="d-flex flex-wrap gap-2 mb-4">
+                                    <span class="s10-tag">全職工作</span>
+                                    <span class="s10-tag">高額績效獎金</span>
+                                    <span class="s10-tag">員工料理體驗</span>
+                                </div>
+
+                                <a href="#s09" class="btn s10-btn wow animate__heartBeat" data-wow-duration="1s"
+                                    data-wow-delay="0s" data-wow-iteration="3">
+                                    立即應徵
+                                    <i class="fa-solid fa-arrow-right ms-2"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- s11  友站連結-->
+    <section id="s11">
+        <div class="container">
+            <div class="row g-4">
+                <!-- 左欄：品牌簡介 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="s11-brand">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>職人廚藝烹飪補習班</span>
+                    </div>
+                    <p class="s11-desc">
+                        深耕台中專業餐飲教育，提供中餐、西餐、法式烘焙證照輔導與創業實作課程，陪伴每位學員烹出理想美味人生。
+                    </p>
+                </div>
+
+                <!-- 中左欄：網站導覽 -->
+                <div class="col-lg-2 col-md-6">
+                    <div class="s11-heading">快速導覽</div>
+                    <ul class="nav flex-column s11-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#s04"><i class="fa-solid fa-angle-right"></i>關於我們</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#s07"><i class="fa-solid fa-angle-right"></i>主廚團隊</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#s08"><i class="fa-solid fa-angle-right"></i>課程方案</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#s10"><i class="fa-solid fa-angle-right"></i>菁英招募</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 中右欄：友站與內部系統連結 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="s11-heading">友站與系統連結</div>
+                    <ul class="nav flex-column s11-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">
+                                <i class="fa-solid fa-clock"></i>差勤系統
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-boxes-stacked"></i>食材物料系統
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#s09">
+                                <i class="fa-solid fa-calendar-check"></i>線上預約試聽
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 右欄：教室據點與聯絡資訊 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="s11-heading">聯絡我們</div>
+                    <ul class="s11-info">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span class="fw-bold">台中市工業一路100號</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>(04) 2359-2181</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <span>週一至週六 09:00 – 21:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 底部版權與 PowerBY 宣告 -->
+            <div class="s11-bottom">
+                <div class="s11-powerby">
+                    PowerBY 跨平台 2026.12
+                </div>
+                <div>
+                    © 2026 職人廚藝烹飪補習班 All Rights Reserved.
+                </div>
+                <div>
+                    <a href="#s01" class="s11-top-btn">
+                        <i class="fa-solid fa-arrow-up"></i>回到頂部
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/counterup2@2.0.2/dist/index.js">	</script>
+    <script src="js/jquery-4.0.0.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/wow.min.js"></script>
+    <script>
+        $(function () {
+            //wow
+            new WOW().init();
+
+            //counterup 2
+            const counterUp = window.counterUp.default
+
+            const callback = entries => {
+                entries.forEach(entry => {
+                    const el = entry.target
+                    if (entry.isIntersecting && !el.classList.contains('is-visible')) {
+                        counterUp(el, {
+                            duration: 5000,
+                            delay: 16,
+                        })
+                        el.classList.add('is-visible')
+                    }
+                })
+            }
+
+            const IO = new IntersectionObserver(callback, { threshold: 1 })
+
+            const el01 = document.querySelector('.counter01')
+            IO.observe(el01)
+
+            const el02 = document.querySelector('.counter02')
+            IO.observe(el02)
+
+            const el03 = document.querySelector('.counter03')
+            IO.observe(el03)
+
+            const el04 = document.querySelector('.counter04')
+            IO.observe(el04)
+
+
+
+            //s09 - 縣市選單
+            $.ajax({
+                type: "GET",
+                url: "js/CityCountyData.json",
+                dataType: "json",
+                success: function (data) {
+                    console.log(data);
+
+                    $("#s09-select-city").empty();
+                    $("#s09-select-city").append(`<option value="" class="text-center" selected disabled>---請選擇上課縣市---</option>`);
+                    data.forEach(function (item) {
+                        let strHTML = `<option value="${item.CityName}">${item.CityName}</option>`;
+                        $("#s09-select-city").append(strHTML);
+                    });
+                },
+                error: function () {
+                    Swal.fire({
+                        title: "連線錯誤",
+                        text: "取得縣市資料錯誤!",
+                        icon: "error"
+                    });
+                }
+            });
+        })
+
+    </script>
+</body>
+
+</html>
